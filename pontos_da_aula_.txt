@@ -1,0 +1,13 @@
+C REATE 
+R EAD 
+U PDATE
+D ELETE
+
+
+
+
+Objeto
+
+Foreach = For --> Para  Each --> cada
+
+CODAR E TESTAR
